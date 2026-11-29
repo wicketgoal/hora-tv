@@ -2235,31 +2235,24 @@
       "url": "https://freecdn.st/hembedplayer/csstream6/1/960/540"
     }
   ],
-  "werder-bremen-vs-borussia-m-gladbach": [
+  "udinese-vs-fiorentina": [
     {
       "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd7.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
       "url": "https://sporrtsonline.top/channels/hd/hd3.php",
       "automatic": true
     },
     {
-      "name": "Server 2",
-      "url": "https://sporrtsonline.top/channels/pt/eleven3.php",
+      "name": "Server 3",
+      "url": "https://sporrtsonline.top/channels/pt/sporttv2.php",
       "automatic": true
     }
   ],
-  "brest-vs-paris": [
-    {
-      "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd4.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sporrtsonline.top/channels/pt/sporttv3.php",
-      "automatic": true
-    }
-  ],
-  "nottingham-forest-vs-chelsea": [
+  "everton-vs-liverpool": [
     {
       "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd1.php",
@@ -2276,22 +2269,10 @@
       "automatic": true
     }
   ],
-  "real-betis-vs-rayo-vallecano": [
+  "valencia-vs-osasuna": [
     {
       "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd6.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sporrtsonline.top/channels/pt/eleven3.php",
-      "automatic": true
-    }
-  ],
-  "hamburger-sv-vs-bayern-m-nchen": [
-    {
-      "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd3.php",
       "automatic": true
     },
     {
@@ -2300,17 +2281,41 @@
       "automatic": true
     }
   ],
-  "mainz-05-vs-union-berlin": [
+  "feyenoord-vs-ajax": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd10.php",
+      "url": "https://sporrtsonline.top/channels/bra/br4.php",
       "automatic": true
     }
   ],
-  "manchester-united-vs-brentford": [
+  "sassuolo-vs-napoli": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd1.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd7.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sporrtsonline.top/channels/pt/sporttv2.php",
+      "automatic": true
+    }
+  ],
+  "auxerre-vs-olympique-marseille": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd4.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sporrtsonline.top/channels/pt/sporttv3.php",
+      "automatic": true
+    }
+  ],
+  "sunderland-vs-tottenham-hotspur": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd2.php",
       "automatic": true
     },
     {
@@ -2319,10 +2324,60 @@
       "automatic": true
     }
   ],
-  "m-laga-vs-athletic-club": [
+  "fulham-vs-afc-bournemouth": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd6.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "brighton-hove-albion-vs-newcastle-united": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd9.php",
+      "automatic": true
+    }
+  ],
+  "freiburg-vs-rb-leipzig": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd3.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sporrtsonline.top/channels/bra/br1.php",
+      "automatic": true
+    }
+  ],
+  "toulouse-vs-rennes": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd4.php",
+      "automatic": true
+    }
+  ],
+  "arsenal-vs-manchester-city": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sporrtsonline.top/channels/pt/eleven1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sporrtsonline.top/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "hoffenheim-vs-augsburg": [
+    {
+      "name": "Server 1",
+      "url": "https://sporrtsonline.top/channels/hd/hd3.php",
       "automatic": true
     },
     {
@@ -2331,14 +2386,7 @@
       "automatic": true
     }
   ],
-  "angers-sco-vs-lens": [
-    {
-      "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd4.php",
-      "automatic": true
-    }
-  ],
-  "torino-vs-lazio": [
+  "roma-vs-monza": [
     {
       "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd7.php",
@@ -2350,19 +2398,24 @@
       "automatic": true
     }
   ],
-  "ipswich-town-vs-aston-villa": [
+  "celta-de-vigo-vs-villarreal": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd2.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd1.php",
       "automatic": true
     },
     {
       "name": "Server 2",
-      "url": "https://sporrtsonline.top/channels/pt/eleven1.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sporrtsonline.top/channels/pt/eleven2.php",
       "automatic": true
     }
   ],
-  "stuttgart-vs-eintracht-frankfurt": [
+  "borussia-dortmund-vs-bayer-leverkusen": [
     {
       "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd3.php",
@@ -2372,28 +2425,31 @@
       "name": "Server 2",
       "url": "https://sporrtsonline.top/channels/pt/eleven3.php",
       "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sporrtsonline.top/channels/bra/br1.php",
+      "automatic": true
     }
   ],
-  "elche-vs-atl-tico-madrid": [
+  "como-vs-juventus": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd6.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd5.php",
       "automatic": true
     },
     {
       "name": "Server 2",
-      "url": "https://sporrtsonline.top/channels/pt/eleven2.php",
-      "automatic": true
-    }
-  ],
-  "internazionale-vs-genoa": [
-    {
-      "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd7.php",
       "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sporrtsonline.top/channels/pt/sporttv3.php",
+      "automatic": true
     }
   ],
-  "psg-vs-lorient": [
+  "olympique-lyonnais-vs-monaco": [
     {
       "name": "Server 1",
       "url": "https://sporrtsonline.top/channels/hd/hd4.php",
@@ -2405,10 +2461,10 @@
       "automatic": true
     }
   ],
-  "real-madrid-vs-deportivo-alav-s": [
+  "real-sociedad-vs-sevilla": [
     {
       "name": "Server 1",
-      "url": "https://sporrtsonline.top/channels/hd/hd2.php",
+      "url": "https://sporrtsonline.top/channels/hd/hd1.php",
       "automatic": true
     },
     {
@@ -2418,7 +2474,7 @@
     },
     {
       "name": "Server 3",
-      "url": "https://sporrtsonline.top/channels/pt/eleven1.php",
+      "url": "https://sporrtsonline.top/channels/pt/eleven2.php",
       "automatic": true
     }
   ]
