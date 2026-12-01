@@ -2010,15 +2010,15 @@
   "south-africa-vs-bangladesh": [
     {
       "name": "Server 1",
-      "url": "https://freecdn.st/hembedplayer/csstream5/1/960/540"
+      "url": "https://wicket-goal.pages.dev/player/?id=NPL1"
     },
     {
       "name": "Server 2",
-      "url": "https://wicket-goal.pages.dev/player/?id=NEP2"
+      "url": "https://freecdn.st/hembedplayer/csstream5/1/960/540"
     },
     {
       "name": "Server 3",
-      "url": "https://freecdn.st/hembedplayer/csstream5/1/960/540"
+      "url": "https://wicket-goal.pages.dev/player/?id=NPL1"
     }
   ],
   "sri-lanka-a-vs-bangladesh-a": [
