@@ -2371,5 +2371,15 @@
       "url": "https://sporrtsonline.top/channels/pt/sporttv2.php",
       "automatic": true
     }
+  ],
+  "melbourne-renegades-vs-brisbane-heat": [
+    {
+      "name": "Server 1",
+      "url": "https://freecdn.st/hembedplayer/csstream6/1/960/540"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://freecdn.st/hembedplayer/csstream6/1/960/540"
+    }
   ]
 }
