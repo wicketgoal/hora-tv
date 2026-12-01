@@ -1,14 +1,14 @@
 [
   {
     "sport": "cricket",
-    "league": "India Tour of New Zealand 2026",
-    "format": "Test",
-    "team1": "New Zealand",
-    "team1_logo": "https://flagcdn.com/w80/nz.png",
-    "team2": "India",
-    "team2_logo": "https://flagcdn.com/w80/in.png",
-    "venue": "Eden Park, Auckland",
-    "start_time": "2026-11-28T03:45:00+05:45",
+    "league": "South Africa Tour of Bangladesh 2026",
+    "format": "ODI",
+    "team1": "South Africa",
+    "team1_logo": "https://flagcdn.com/w80/sa.png",
+    "team2": "Bangladesh",
+    "team2_logo": "https://flagcdn.com/w80/ba.png",
+    "venue": "Buffalo Park, East London",
+    "start_time": "2026-12-01T13:45:00+05:45",
     "duration": 540
   },
 
