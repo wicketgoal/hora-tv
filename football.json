@@ -13,26 +13,14 @@
   },
   {
     "sport": "football",
-    "league": "Bundesliga",
+    "league": "LaLiga",
     "format": "Club",
-    "team1": "Bochum",
-    "team1_logo": "https://assets.footylogos.com/logos/vfl-bochum/vfl-bochum-logo-footylogos.svg",
-    "team2": "Augsburg",
-    "team2_logo": "https://assets.footylogos.com/logos/fc-augsburg/fc-augsburg-logo-footylogos.svg",
+    "team1": "Real Sociedad",
+    "team1_logo": "https://assets.footylogos.com/logos/real-sociedad/real-sociedad-logo-footylogos.svg",
+    "team2": "Real Madrid",
+    "team2_logo": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
     "venue": "",
-    "start_time": "2026-12-02T01:30:00+05:45",
-    "duration": 120
-  },
-  {
-    "sport": "football",
-    "league": "Bundesliga",
-    "format": "Club",
-    "team1": "Eintracht Frankfurt",
-    "team1_logo": "https://assets.footylogos.com/logos/eintracht-frankfurt/eintracht-frankfurt-logo-footylogos.svg",
-    "team2": "Borussia Dortmund",
-    "team2_logo": "https://assets.footylogos.com/logos/borussia-dortmund/borussia-dortmund-logo-footylogos.svg",
-    "venue": "",
-    "start_time": "2026-12-02T01:30:00+05:45",
+    "start_time": "2026-12-01T23:45:00+05:45",
     "duration": 120
   },
   {
@@ -40,7 +28,7 @@
     "league": "Premier League",
     "format": "Club",
     "team1": "Liverpool",
-    "team1_logo": "https://a.espncdn.com/guid/a47fbcec-c948-cf4c-9e41-3dfa37588c9c/logos/primary_logo_on_secondary_color.png",
+    "team1_logo": "https://assets.footylogos.com/logos/liverpool/liverpool-logo-footylogos.svg",
     "team2": "Sunderland",
     "team2_logo": "https://assets.footylogos.com/logos/sunderland/sunderland-logo-footylogos.svg",
     "venue": "",
@@ -73,6 +61,30 @@
   },
   {
     "sport": "football",
+    "league": "Bundesliga",
+    "format": "Club",
+    "team1": "Bochum",
+    "team1_logo": "https://assets.footylogos.com/logos/vfl-bochum/vfl-bochum-logo-footylogos.svg",
+    "team2": "Augsburg",
+    "team2_logo": "https://assets.footylogos.com/logos/fc-augsburg/fc-augsburg-logo-footylogos.svg",
+    "venue": "",
+    "start_time": "2026-12-02T01:30:00+05:45",
+    "duration": 120
+  },
+  {
+    "sport": "football",
+    "league": "Bundesliga",
+    "format": "Club",
+    "team1": "Eintracht Frankfurt",
+    "team1_logo": "https://assets.footylogos.com/logos/eintracht-frankfurt/eintracht-frankfurt-logo-footylogos.svg",
+    "team2": "Borussia Dortmund",
+    "team2_logo": "https://assets.footylogos.com/logos/borussia-dortmund/borussia-dortmund-logo-footylogos.svg",
+    "venue": "",
+    "start_time": "2026-12-02T01:30:00+05:45",
+    "duration": 120
+  },
+  {
+    "sport": "football",
     "league": "Premier League",
     "format": "Club",
     "team1": "Newcastle United",
@@ -93,18 +105,6 @@
     "team2_logo": "https://assets.footylogos.com/logos/arsenal/arsenal-logo-footylogos.svg",
     "venue": "",
     "start_time": "2026-12-02T02:00:00+05:45",
-    "duration": 120
-  },
-  {
-    "sport": "football",
-    "league": "LaLiga",
-    "format": "Club",
-    "team1": "Real Sociedad",
-    "team1_logo": "https://assets.footylogos.com/logos/real-sociedad/real-sociedad-logo-footylogos.svg",
-    "team2": "Real Madrid",
-    "team2_logo": "https://assets.footylogos.com/logos/real-madrid/real-madrid-logo-footylogos.svg",
-    "venue": "",
-    "start_time": "2026-12-01T23:45:00+05:45",
     "duration": 120
   },
   {
