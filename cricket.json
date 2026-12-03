@@ -1,27 +1,27 @@
 [
   {
     "sport": "cricket",
-    "league": "South Africa Tour of Bangladesh 2026",
-    "format": "ODI",
-    "team1": "South Africa",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/382700/382733.png",
-    "team2": "Bangladesh",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/341400/341456.png",
-    "venue": "Buffalo Park, East London",
-    "start_time": "2026-12-01T13:45:00+05:45",
-    "duration": 540
+    "league": "ILT20 2026",
+    "format": "t20",
+    "team1": "Abu Dhabi Knight Riders",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
+    "team2": "Gulf Giants",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411154.png",
+    "venue": "DICS, Dubai",
+    "start_time": "2026-12-03T20:15:00+05:45",
+    "duration": 240
   },
 
   {
     "sport": "cricket",
     "league": "WBBL 2026",
     "format": "T20",
-    "team1": "Melbourne Renegades",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313500/313508.logo.png",
+    "team1": "Perth Scorchers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313500/313507.logo.png",
     "team2": "Brisbane Heat",
     "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313500/313503.logo.png",
     "venue": "Junction Oval, Melbourne",
-    "start_time": "2026-12-01T13:55:00+05:45",
+    "start_time": "2026-12-03T13:55:00+05:45",
     "duration": 240
   },
 
