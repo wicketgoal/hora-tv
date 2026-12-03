@@ -2385,5 +2385,23 @@
       "name": "Server 2",
       "url": "https://freecdn.st/hembedplayer/csstream6/1/960/540"
     }
+  ],
+  "nepal-vs-italy": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 4",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC2"
+    }
   ]
 }
