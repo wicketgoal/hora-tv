@@ -2690,5 +2690,23 @@
       "url": "https://sporrtsonline.top/channels/pt/eleven1.php",
       "automatic": true
     }
+  ],
+  "nepal-vs-uganda": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 4",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC2"
+    }
   ]
 }
