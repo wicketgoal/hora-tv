@@ -2693,19 +2693,19 @@
   ],
   "nepal-vs-uganda": [
     {
-      "name": "Server 1",
-      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+      "name": "For Nepal Viewers",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
     },
     {
-      "name": "Server 2",
-      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+      "name": "Worldwide",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
     },
     {
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC"
     },
     {
-      "name": "Server 4",
+      "name": "India Only",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC2"
     }
   ]
