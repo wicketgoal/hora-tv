@@ -2748,5 +2748,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/football/football2/"
     }
+  ],
+  "maldives-vs-bahrain": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/football/football3/"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/football/football3/"
+    }
   ]
 }
