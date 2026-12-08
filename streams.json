@@ -2547,5 +2547,15 @@
       "name": "Server 1",
       "url": "https://wicket-goal.pages.dev/player/?id=BHU"
     }
+  ],
+  "dubai-capitals-vs-sharjah-warriorz": [
+    {
+      "name": "Server 1",
+      "url": "https://freecdn.st/hembedplayer/csstream7/1/960/540"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://freecdn.st/hembedplayer/csstream7/1/960/540"
+    }
   ]
 }
