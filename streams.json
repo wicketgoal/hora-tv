@@ -2616,5 +2616,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/football/football1/"
     }
+  ],
+  "jersey-vs-uganda": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/football/football2/"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/football/football2/"
+    }
   ]
 }
