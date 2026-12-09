@@ -2626,5 +2626,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/football/football2/"
     }
+  ],
+  "nepal-a-vs-maldives": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    }
   ]
 }
