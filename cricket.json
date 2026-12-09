@@ -11,6 +11,72 @@
     "start_time": "2026-12-08T20:15:00+05:45",
     "duration": 240
   },
+
+  {
+    "sport": "cricket",
+    "league": "New Zealand Tour of Australia",
+    "format": "Test",
+    "team1": "Australia",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "team2": "New Zealand",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "start_time": "2026-12-09T08:00:00+05:45",
+    "duration": 440
+  },
+
+  {
+    "sport": "cricket",
+    "league": "New Zealand Tour of Australia",
+    "format": "Test",
+    "team1": "Australia",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "team2": "New Zealand",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "start_time": "2026-12-10T08:00:00+05:45",
+    "duration": 440
+  },
+
+  {
+    "sport": "cricket",
+    "league": "New Zealand Tour of Australia",
+    "format": "Test",
+    "team1": "Australia",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "team2": "New Zealand",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "start_time": "2026-12-11T08:00:00+05:45",
+    "duration": 440
+  },
+
+  {
+    "sport": "cricket",
+    "league": "New Zealand Tour of Australia",
+    "format": "Test",
+    "team1": "Australia",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "team2": "New Zealand",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "start_time": "2026-12-12T08:00:00+05:45",
+    "duration": 440
+  },
+
+  {
+    "sport": "cricket",
+    "league": "New Zealand Tour of Australia",
+    "format": "Test",
+    "team1": "Australia",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340400/340493.png",
+    "team2": "New Zealand",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340505.png",
+    "venue": "Dubai International Cricket Stadium, Dubai",
+    "start_time": "2026-12-13T08:00:00+05:45",
+    "duration": 440
+  },
+  
   {
     "sport": "cricket",
     "league": "ILT20",
