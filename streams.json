@@ -2606,5 +2606,15 @@
       "url": "https://sportsonliinne.click/channels/bra/br6.php",
       "automatic": true
     }
+  ],
+  "canada-vs-italy": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/football/football1/"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/football/football1/"
+    }
   ]
 }
