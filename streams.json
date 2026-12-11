@@ -2676,5 +2676,27 @@
       "url": "https://sportsonliinne.click/channels/hd/hd11.php",
       "automatic": true
     }
+  ],
+  "nepal-vs-jersey": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC2"
+    },
+    {
+      "name": "Server 4",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 5",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    }
   ]
 }
