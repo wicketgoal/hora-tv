@@ -2698,5 +2698,15 @@
       "name": "Server 5",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC"
     }
+  ],
+  "sharjah-warriorz-vs-mi-emirates": [
+    {
+      "name": "Server 1",
+      "url": "https://freecdn.st/hembedplayer/csstream7/1/960/540"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://freecdn.st/hembedplayer/csstream7/1/960/540"
+    }
   ]
 }
