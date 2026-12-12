@@ -390,7 +390,7 @@
     "team2_logo": "https://flagcdn.com/w160/ca.png",
     "venue": "Mulpani Cricket Ground, Kathmandu",
     "start_time": "2026-12-12T09:15:00+05:45",
-    "duration": 480
+    "duration": 280
   },
   {
     "sport": "cricket",
@@ -728,7 +728,7 @@
     "team2_logo": "https://flagcdn.com/w160/bt.png",
     "venue": "Gelephu International Cricket Ground, Gelephu",
     "start_time": "2026-12-12T13:15:00+05:45",
-    "duration": 240
+    "duration": 140
   },
 
   {
@@ -738,8 +738,8 @@
     "match_number": 15,
     "team1": "Bahrain",
     "team1_logo": "https://flagcdn.com/w160/bh.png",
-    "team2": "TBD",
-    "team2_logo": "",
+    "team2": "Nepal 'A'",
+    "team2_logo": "https://flagcdn.com/w160/np.png",
     "venue": "Gelephu International Cricket Ground, Gelephu",
     "start_time": "2026-12-13T13:15:00+05:45",
     "duration": 240
