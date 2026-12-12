@@ -2477,206 +2477,6 @@
       "url": "https://wicket-goal.pages.dev/player/?id=CWC2"
     }
   ],
-  "kairat-vs-csu-craiova": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
-      "automatic": true
-    }
-  ],
-  "brann-vs-sporting-braga": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
-      "automatic": true
-    }
-  ],
-  "celje-vs-olympiakos-piraeus": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "rennes-vs-dinamo-zagreb": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd4.php",
-      "automatic": true
-    }
-  ],
-  "omonia-nicosia-vs-celtic": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
-      "automatic": true
-    }
-  ],
-  "olympique-marseille-vs-celta-de-vigo": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
-      "automatic": true
-    }
-  ],
-  "jagiellonia-bia-ystok-vs-crystal-palace": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
-      "automatic": true
-    }
-  ],
-  "hapoel-be-er-sheva-vs-juventus": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
-      "automatic": true
-    }
-  ],
-  "az-vs-sturm-graz": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
-      "automatic": true
-    }
-  ],
-  "ararat-armenia-vs-nec": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
-      "automatic": true
-    }
-  ],
-  "anderlecht-vs-hoffenheim": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd3.php",
-      "automatic": true
-    }
-  ],
-  "riga-vs-atalanta": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
-      "automatic": true
-    }
-  ],
-  "afc-bournemouth-vs-viktoria-plze": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
-      "automatic": true
-    }
-  ],
-  "hearts-vs-borac-banja-luka": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
-      "automatic": true
-    }
-  ],
-  "real-sociedad-vs-torreense": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
-      "automatic": true
-    }
-  ],
-  "milan-vs-sunderland": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
-      "automatic": true
-    }
-  ],
-  "agf-vs-twente": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
-      "automatic": true
-    }
-  ],
-  "sint-truiden-vs-ajax": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
-      "automatic": true
-    }
-  ],
-  "bayer-leverkusen-vs-be-ikta": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd3.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
-      "automatic": true
-    }
-  ],
-  "benfica-vs-ofi": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/pt/sporttv5.php",
-      "automatic": true
-    }
-  ],
-  "olympique-lyonnais-vs-union-saint-gilloise": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd4.php",
-      "automatic": true
-    }
-  ],
-  "salzburg-vs-sparta-praha": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "brighton-hove-albion-vs-monaco": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd2.php",
-      "automatic": true
-    }
-  ],
-  "leicester-city-vs-sheffield-wednesday": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/bra/br6.php",
-      "automatic": true
-    }
-  ],
-  "cruz-azul-vs-guadalajara": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
   "nepal-vs-jersey": [
     {
       "name": "Fancode HD",
@@ -2749,6 +2549,388 @@
     {
       "name": "Server 4",
       "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    }
+  ],
+  "bb-erzurumspor-vs-kas-mpa-a": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "feirense-vs-uni-o-de-leiria": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
+    }
+  ],
+  "hertha-bsc-vs-darmstadt-98": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
+      "automatic": true
+    }
+  ],
+  "stoke-city-vs-west-bromwich-albion": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "levante-vs-deportivo-alav-s": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
+      "automatic": true
+    }
+  ],
+  "pau-vs-saint-tienne": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd4.php",
+      "automatic": true
+    }
+  ],
+  "alanyaspor-vs-samsunspor": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "cagliari-vs-venezia": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
+      "automatic": true
+    }
+  ],
+  "borussia-dortmund-vs-augsburg": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd3.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
+      "automatic": true
+    }
+  ],
+  "stuttgart-vs-union-berlin": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    }
+  ],
+  "k-ln-vs-rb-leipzig": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
+      "automatic": true
+    }
+  ],
+  "liverpool-vs-leeds-united": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "fulham-vs-brentford": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/bra/br6.php",
+      "automatic": true
+    }
+  ],
+  "ipswich-town-vs-newcastle-united": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "villarreal-vs-rayo-vallecano": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
+      "automatic": true
+    }
+  ],
+  "estoril-vs-santa-clara": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
+    }
+  ],
+  "ey-pspor-vs-galatasaray": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv5.php",
+      "automatic": true
+    }
+  ],
+  "psg-vs-paris": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd4.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv3.php",
+      "automatic": true
+    }
+  ],
+  "lecce-vs-sassuolo": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/bra/br6.php",
+      "automatic": true
+    }
+  ],
+  "palmeiras-vs-mamelodi-sundowns": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 4",
+      "url": "https://sportsonliinne.click/channels/bra/br3.php",
+      "automatic": true
+    }
+  ],
+  "manchester-city-vs-chelsea": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "m-laga-vs-barcelona": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 4",
+      "url": "https://sportsonliinne.click/channels/bra/br4.php",
+      "automatic": true
+    }
+  ],
+  "borussia-m-gladbach-vs-eintracht-frankfurt": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd3.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
+      "automatic": true
+    }
+  ],
+  "al-nassr-vs-al-shabab": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "heerenveen-vs-go-ahead-eagles": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
+      "automatic": true
+    }
+  ],
+  "mar-timo-vs-rio-ave": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
+      "automatic": true
+    }
+  ],
+  "lusitania-fc-lourosa-vs-tondela": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv4.php",
+      "automatic": true
+    }
+  ],
+  "cr-belouizdad-vs-red-arrows": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "dynamo-dresden-vs-energie-cottbus": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd3.php",
+      "automatic": true
+    }
+  ],
+  "como-vs-bologna": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv3.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "nice-vs-lens": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd4.php",
+      "automatic": true
+    }
+  ],
+  "real-betis-vs-racing-santander": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+      "automatic": true
+    }
+  ],
+  "pec-zwolle-vs-excelsior": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
+      "automatic": true
+    }
+  ],
+  "gil-vicente-vs-sporting-cp": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/bra/br6.php",
+      "automatic": true
+    }
+  ],
+  "santa-fe-vs-atl-tico-bucaramanga": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "rosario-central-vs-river-plate": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/bra/br6.php",
+      "automatic": true
     }
   ]
 }
