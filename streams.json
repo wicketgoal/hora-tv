@@ -2679,12 +2679,12 @@
   ],
   "nepal-vs-jersey": [
     {
-      "name": "Server 1",
-      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+      "name": "Fancode HD",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
     },
     {
       "name": "Server 2",
-      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
     },
     {
       "name": "Server 3",
@@ -2696,7 +2696,7 @@
     },
     {
       "name": "Server 5",
-      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
     }
   ],
   "sharjah-warriorz-vs-mi-emirates": [
