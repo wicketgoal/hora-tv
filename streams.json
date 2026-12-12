@@ -2722,5 +2722,15 @@
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BHU"
     }
+  ],
+  "namibia-vs-canada": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC4"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC4"
+    }
   ]
 }
