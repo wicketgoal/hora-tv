@@ -2708,5 +2708,19 @@
       "name": "Server 2",
       "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
     }
+  ],
+  "nepal-a-vs-bhutan": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    }
   ]
 }
