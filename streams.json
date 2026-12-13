@@ -2932,5 +2932,15 @@
       "url": "https://sportsonliinne.click/channels/bra/br6.php",
       "automatic": true
     }
+  ],
+  "uganda-vs-kuwait": [
+    {
+      "name": "Server 1",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251188"
+    },
+    {
+      "name": "Server 2",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251188"
+    }
   ]
 }
