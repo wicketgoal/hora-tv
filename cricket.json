@@ -1,14 +1,14 @@
 [
   {
     "sport": "cricket",
-    "league": "ILT20",
-    "format": "T20",
-    "team1": "Dubai Capitals",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411155.png",
-    "team2": "Sharjah Warriorz",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/394600/394631.png",
-    "venue": "Dubai International Cricket Stadium, Dubai",
-    "start_time": "2026-09-11T20:15:00+05:45",
+    "league": "Sri Lanka Tour of India",
+    "format": "ODI",
+    "team1": "India",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
+    "team2": "Sri Lanka",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340000/340047.png",
+    "venue": "Visakhapatnam",
+    "start_time": "2026-09-13T14:15:00+05:45",
     "duration": 240
   },
 
