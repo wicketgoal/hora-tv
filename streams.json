@@ -2966,5 +2966,15 @@
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BHU"
     }
+  ],
+  "mi-emirates-vs-dubai-capitals": [
+    {
+      "name": "Server 1",
+      "url": "FS"
+    },
+    {
+      "name": "Fancode HD",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251076"
+    }
   ]
 }
