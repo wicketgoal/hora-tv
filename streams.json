@@ -2952,5 +2952,19 @@
       "name": "Server 2",
       "url": "http://wicket-goal.pages.dev/fancode/?id=4251189"
     }
+  ],
+  "bahrain-vs-nepal-a": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    },
+    {
+      "name": "Fancode HD",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251331"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BHU"
+    }
   ]
 }
