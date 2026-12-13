@@ -2942,5 +2942,15 @@
       "name": "Server 2",
       "url": "http://wicket-goal.pages.dev/fancode/?id=4251188"
     }
+  ],
+  "united-arab-emirates-vs-italy": [
+    {
+      "name": "Server 1",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251189"
+    },
+    {
+      "name": "Server 2",
+      "url": "http://wicket-goal.pages.dev/fancode/?id=4251189"
+    }
   ]
 }
