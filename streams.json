@@ -2764,5 +2764,15 @@
       "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
       "automatic": true
     }
+  ],
+  "abu-dhabi-knight-riders-vs-dubai-capitals": [
+    {
+      "name": "Server 1",
+      "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
+    }
   ]
 }
