@@ -1033,16 +1033,20 @@
   ],
   "nepal-vs-canada": [
     {
-      "name": "Server 1",
+      "name": "Fancode HD",
       "url": "https://wicket-goal.pages.dev/fancode/?id=4251191"
     },
     {
-      "name": "Nepali",
-      "url": "https://wicket-goal.pages.dev/fancode/?id=4251191"
+      "name": "Smooth",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
     },
     {
       "name": "English",
-      "url": "https://embedsports.me/cricket/canada-vs-nepal-stream-2"
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    },
+    {
+      "name": "Server 4",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251191"
     }
   ],
   "nepal-vs-oman": [
