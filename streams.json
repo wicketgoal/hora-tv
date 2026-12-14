@@ -2986,5 +2986,15 @@
       "name": "Server 2",
       "url": "http://wicket-goal.pages.dev/fancode/?id=4251077"
     }
+  ],
+  "jersey-vs-namibia": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251190"
+    },
+    {
+      "name": "Fancode",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251190"
+    }
   ]
 }
