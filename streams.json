@@ -2774,5 +2774,15 @@
       "name": "Server 2",
       "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
     }
+  ],
+  "uganda-vs-italy": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251192"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251192"
+    }
   ]
 }
