@@ -2842,5 +2842,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/fancode/?id=4251195"
     }
+  ],
+  "gulf-giants-vs-abu-dhabi-knight-riders": [
+    {
+      "name": "Server 1",
+      "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://freecdn.st/hembedplayer/csstream4/1/960/540"
+    }
   ]
 }
