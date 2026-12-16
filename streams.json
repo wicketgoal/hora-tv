@@ -2832,5 +2832,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/fancode/?id=4251194"
     }
+  ],
+  "jersey-vs-canada": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251195"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251195"
+    }
   ]
 }
