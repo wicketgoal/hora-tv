@@ -2822,5 +2822,15 @@
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BBL"
     }
+  ],
+  "italy-vs-kuwait": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251194"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251194"
+    }
   ]
 }
