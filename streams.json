@@ -2808,5 +2808,19 @@
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BBL"
     }
+  ],
+  "sydney-thunder-vs-adelaide-strikers": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    }
   ]
 }
