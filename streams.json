@@ -3182,5 +3182,15 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC3"
     }
+  ],
+  "italy-vs-jersey": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC4"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC4"
+    }
   ]
 }
