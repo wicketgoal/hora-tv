@@ -3156,5 +3156,23 @@
       "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
       "automatic": true
     }
+  ],
+  "nepal-vs-kuwait": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC"
+    },
+    {
+      "name": "Server 4",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
+    }
   ]
 }
