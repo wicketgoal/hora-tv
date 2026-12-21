@@ -3180,5 +3180,15 @@
       "name": "Server 1",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC3"
     }
+  ],
+  "melbourne-stars-vs-brisbane-heat": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    }
   ]
 }
