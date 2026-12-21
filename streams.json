@@ -3174,5 +3174,11 @@
       "name": "Server 4",
       "url": "https://wicket-goal.pages.dev/player/?id=CWC1"
     }
+  ],
+  "canada-vs-uganda": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=CWC3"
+    }
   ]
 }
