@@ -82,12 +82,12 @@
     "sport": "cricket",
     "league": "Big Bash League",
     "format": "T20",
-    "team1": "Perth Scorchers",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
-    "team2": "Hobart Hurricanes",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
-    "venue": "Perth Stadium, Perth",
-    "start_time": "2026-12-20T14:00:00+05:45",
+    "team1": "Sydney Sixers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
+    "team2": "Melbourne Renegades",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
+    "venue": "Sydney",
+    "start_time": "2026-12-22T14:00:00+05:45",
     "duration": 240
   },
   {
