@@ -2809,82 +2809,6 @@
       "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
     }
   ],
-  "konyaspor-vs-mran-yespor": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "kas-mpa-a-vs-malatya-ys": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "adana-1954-fk-vs-amed-sk": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "i-stanbul-ba-ak-ehir-vs-bursaspor": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
-      "automatic": true
-    }
-  ],
-  "fenerbah-e-vs-24-erzincanspor": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
-      "automatic": true
-    }
-  ],
-  "sporting-braga-vs-academico-viseu": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/bra/br6.php",
-      "automatic": true
-    }
-  ],
-  "internazionale-vs-lazio": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/hd/hd7.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 3",
-      "url": "https://sportsonliinne.click/channels/pt/sporttv3.php",
-      "automatic": true
-    }
-  ],
-  "sporting-cp-vs-estoril": [
-    {
-      "name": "Server 1",
-      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
-      "automatic": true
-    },
-    {
-      "name": "Server 2",
-      "url": "https://sportsonliinne.click/channels/bra/br2.php",
-      "automatic": true
-    }
-  ],
   "sydney-sixers-vs-melbourne-renegades": [
     {
       "name": "Server 1",
@@ -2925,6 +2849,100 @@
     {
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    }
+  ],
+  "band-rmaspor-vs-gen-lerbirli-i": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "sivasspor-vs-samsunspor": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "fatih-karag-mr-k-vs-rizespor": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "alanyaspor-vs-1461-trabzon-fk": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "al-nassr-vs-al-ahli": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/hd/hd6.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
+    }
+  ],
+  "rsb-berkane-vs-widad-t-mara": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    }
+  ],
+  "galatasaray-vs-1984-mu-spor": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
+      "automatic": true
+    }
+  ],
+  "maghreb-f-s-vs-moghreb-t-touan": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    }
+  ],
+  "olympiakos-piraeus-vs-aek-athens": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "portimonense-vs-lourosa": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
+      "automatic": true
+    }
+  ],
+  "far-rabat-vs-amal-tiznit": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    }
+  ],
+  "tondela-vs-benfica-b": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
     }
   ]
 }
