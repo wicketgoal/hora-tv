@@ -96,12 +96,12 @@
     "sport": "cricket",
     "league": "Big Bash League",
     "format": "T20",
-    "team1": "Sydney Thunders",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
-    "team2": "Adelaide Strikers",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
-    "venue": "Adelaide",
-    "start_time": "2026-12-23T14:00:00+05:45",
+    "team1": "Sydney Sixers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
+    "team2": "Brisbane Heat",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
+    "venue": "Sydney",
+    "start_time": "2026-12-26T12:50:00+05:45",
     "duration": 240
   },
   {
