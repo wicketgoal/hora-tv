@@ -3030,5 +3030,19 @@
       "url": "https://sportsonliinne.click/channels/bra/br2.php",
       "automatic": true
     }
+  ],
+  "sydney-sixers-vs-brisbane-heat": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251277"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/fancode/?id=4251277"
+    }
   ]
 }
