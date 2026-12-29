@@ -1,6 +1,5 @@
 [
 
-
   {
     "sport": "cricket",
     "league": "Sri Lanka Tour of India",
@@ -79,29 +78,28 @@
     "duration": 440
   },
   
-   {
-    "sport": "cricket",
-    "league": "ILT20",
-    "format": "T20",
-    "team1": "Abu Dhabi Knight Riders",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/349600/349617.png",
-    "team2": "Gulf Giants",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/411100/411154.png",
-    "venue": "Dubai International Cricket Stadium",
-    "start_time": "2026-12-20T20:15:00+05:45",
-    "duration": 240
-  }, 
-
   {
     "sport": "cricket",
     "league": "Big Bash League",
     "format": "T20",
-    "team1": "Sydney Sixers",
-    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
-    "team2": "Brisbane Heat",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
-    "venue": "Sydney",
-    "start_time": "2026-12-26T12:50:00+05:45",
+    "team1": "Hobart Hurricanes",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
+    "team2": "Melbourne Stars",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
+    "venue": "Bellerive Oval, Hobart",
+    "start_time": "2026-12-29T14:00:00+05:45",
+    "duration": 240
+  },
+  {
+    "sport": "cricket",
+    "league": "India Women tour of South Africa",
+    "format": "T20I",
+    "team1": "South Africa Women",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/382700/382733.png",
+    "team2": "India Women",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
+    "venue": "JB Marks Oval, Potchefstroom",
+    "start_time": "2026-12-29T21:15:00+05:45",
     "duration": 240
   },
   {
@@ -110,59 +108,133 @@
     "format": "T20",
     "team1": "Perth Scorchers",
     "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
-    "team2": "Melbourne Stars",
-    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
-    "venue": "Perth",
-    "start_time": "2026-12-26T16:00:00+05:45",
+    "team2": "Sydney Thunder",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
+    "venue": "Perth Stadium, Perth",
+    "start_time": "2026-12-30T14:00:00+05:45",
     "duration": 240
   },
   {
     "sport": "cricket",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "format": "ODI",
-    "team1": "Namibia",
-    "team1_logo": "https://flagcdn.com/w160/na.png",
-    "team2": "United Arab Emirates",
-    "team2_logo": "https://flagcdn.com/w160/ae.png",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "start_time": "2026-12-20T09:00:00+05:45",
-    "duration": 480
+    "league": "India Women tour of South Africa",
+    "format": "T20I",
+    "team1": "South Africa Women",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/382700/382733.png",
+    "team2": "India Women",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
+    "venue": "JB Marks Oval, Potchefstroom",
+    "start_time": "2026-12-29T21:15:00+05:45",
+    "duration": 240
   },
   {
     "sport": "cricket",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "format": "ODI",
-    "team1": "Italy",
-    "team1_logo": "https://flagcdn.com/w160/it.png",
-    "team2": "Jersey",
-    "team2_logo": "https://flagcdn.com/w160/je.png",
-    "venue": "Mulpani Cricket Ground, Kathmandu",
-    "start_time": "2026-12-20T09:00:00+05:45",
-    "duration": 480
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Adelaide Strikers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
+    "team2": "Melbourne Stars",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
+    "venue": "Adelaide Oval, Adelaide",
+    "start_time": "2026-12-31T14:00:00+05:45",
+    "duration": 240
   },
   {
     "sport": "cricket",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
-    "format": "ODI",
-    "team1": "Nepal",
-    "team1_logo": "https://flagcdn.com/w160/np.png",
-    "team2": "Kuwait",
-    "team2_logo": "https://flagcdn.com/w160/kw.png",
-    "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
-    "start_time": "2026-12-21T09:00:00+05:45",
-    "duration": 480
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Melbourne Renegades",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
+    "team2": "Sydney Sixers",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
+    "venue": "Melbourne Cricket Ground, Melbourne",
+    "start_time": "2027-01-01T10:45:00+05:45",
+    "duration": 240
   },
   {
     "sport": "cricket",
-    "league": "ICC Cricket World Cup Qualifier Play-off",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Brisbane Heat",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
+    "team2": "Hobart Hurricanes",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
+    "venue": "The Gabba, Brisbane",
+    "start_time": "2027-01-01T14:00:00+05:45",
+    "duration": 240
+  },
+  {
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Sydney Thunder",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
+    "team2": "Perth Scorchers",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
+    "venue": "Sydney Showground Stadium, Sydney",
+    "start_time": "2027-01-02T14:00:00+05:45",
+    "duration": 240
+  },
+  {
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Sydney Sixers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313471.logo.png",
+    "team2": "Adelaide Strikers",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313465.logo.png",
+    "venue": "Sydney Cricket Ground, Sydney",
+    "start_time": "2027-01-03T14:00:00+05:45",
+    "duration": 240
+  },
+  {
+    "sport": "cricket",
+    "league": "India tour of Zimbabwe",
     "format": "ODI",
-    "team1": "Canada",
-    "team1_logo": "https://flagcdn.com/w160/ca.png",
-    "team2": "Uganda",
-    "team2_logo": "https://flagcdn.com/w160/ug.png",
-    "venue": "Mulpani Cricket Ground, Kathmandu",
-    "start_time": "2026-12-21T09:00:00+05:45",
-    "duration": 480
+    "team1": "India",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/381800/381895.png",
+    "team2": "Zimbabwe",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/340500/340503.png",
+    "venue": "Eden Gardens, Kolkata",
+    "start_time": "2027-01-03T14:15:00+05:45",
+    "duration": 540
+  },
+
+  {
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Melbourne Stars",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313470.logo.png",
+    "team2": "Melbourne Renegades",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313469.logo.png",
+    "venue": "Melbourne Cricket Ground, Melbourne",
+    "start_time": "2027-01-04T12:50:00+05:45",
+    "duration": 240
+  },
+  {
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Perth Scorchers",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313468.logo.png",
+    "team2": "Brisbane Heat",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313466.logo.png",
+    "venue": "Perth Stadium, Perth",
+    "start_time": "2027-01-04T16:00:00+05:45",
+    "duration": 240
+  },
+  
+  {
+    "sport": "cricket",
+    "league": "Big Bash League",
+    "format": "T20",
+    "team1": "Hobart Hurricanes",
+    "team1_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313467.logo.png",
+    "team2": "Sydney Thunder",
+    "team2_logo": "https://img1.hscicdn.com/image/upload/f_auto,t_ds_square_w_160,q_50/lsci/db/PICTURES/CMS/313400/313472.logo.png",
+    "venue": "Bellerive Oval, Hobart",
+    "start_time": "2027-01-05T14:00:00+05:45",
+    "duration": 240
   }
   
 ]
