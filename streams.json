@@ -2874,5 +2874,139 @@
       "name": "Server 2",
       "url": "https://wicket-goal.pages.dev/fancode/?id=4251279"
     }
+  ],
+  "melbourne-victory-vs-wellington-phoenix": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd2.php",
+      "automatic": true
+    }
+  ],
+  "wadi-degla-vs-asyut-petrol": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "wrexham-vs-blackburn-rovers": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 4",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "future-vs-al-masry": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd11.php",
+      "automatic": true
+    }
+  ],
+  "penafiel-vs-amarante": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv4.php",
+      "automatic": true
+    }
+  ],
+  "casa-pia-vs-famalic-o": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv1.php",
+      "automatic": true
+    }
+  ],
+  "tottenham-hotspur-vs-brighton-hove-albion": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br6.php",
+      "automatic": true
+    }
+  ],
+  "hull-city-vs-leeds-united": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd2.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven3.php",
+      "automatic": true
+    }
+  ],
+  "birmingham-city-vs-cardiff-city": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd8.php",
+      "automatic": true
+    }
+  ],
+  "everton-vs-manchester-city": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd10.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/eleven1.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 3",
+      "url": "https://sportsonliinne.click/channels/bra/br2.php",
+      "automatic": true
+    }
+  ],
+  "southampton-vs-west-ham-united": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd9.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/sporttv2.php",
+      "automatic": true
+    }
+  ],
+  "benfica-vs-sporting-cp": [
+    {
+      "name": "Server 1",
+      "url": "https://sportsonliinne.click/channels/hd/hd5.php",
+      "automatic": true
+    },
+    {
+      "name": "Server 2",
+      "url": "https://sportsonliinne.click/channels/pt/btv.php",
+      "automatic": true
+    }
   ]
 }
