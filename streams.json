@@ -3032,5 +3032,19 @@
       "name": "Server 2",
       "url": "https://freecdn.st/hembedplayer/csstream7/1/960/540"
     }
+  ],
+  "perth-scorchers-vs-sydney-thunder": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    }
   ]
 }
