@@ -3070,5 +3070,19 @@
       "name": "Server 3",
       "url": "https://wicket-goal.pages.dev/player/?id=BBL"
     }
+  ],
+  "brisbane-heat-vs-hobart-hurricanes": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    }
   ]
 }
