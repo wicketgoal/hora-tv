@@ -3247,5 +3247,19 @@
       "url": "https://sportsonliinne.click/channels/bra/br2.php",
       "automatic": true
     }
+  ],
+  "sydney-thunder-vs-perth-scorchers": [
+    {
+      "name": "Server 1",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL1"
+    },
+    {
+      "name": "Server 2",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    },
+    {
+      "name": "Server 3",
+      "url": "https://wicket-goal.pages.dev/player/?id=BBL"
+    }
   ]
 }
